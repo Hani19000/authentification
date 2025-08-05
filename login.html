@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Connexion</h2>
+        <form id="loginForm">
+            <label for="email">Email</label>
+            <input type="email" id="loginEmail" name="email" required>
+            <label for="password">Mot de passe</label>
+            <input type="password" id="loginPassword" name="password" required>
+            <div id="loginAlert" class="alert" style="display:none;"></div>
+            <button type="submit">Se connecter</button>
+        </form>
+        <a class="link" href="register.html">Créer un compte</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
